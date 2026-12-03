@@ -1,2 +1,0 @@
-#Sk-Bit Project
-<br>
